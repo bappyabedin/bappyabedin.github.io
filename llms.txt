@@ -1,0 +1,24 @@
+# Bappy Abedin (Md. Joynal Abedin) — Digital Marketing, Meta Ads & Shopify E-Commerce Specialist
+
+> Official portfolio and growth engineering knowledge base of Bappy Abedin (Md. Joynal Abedin), based in Mirpur 10, Dhaka, Bangladesh. Open to Dhaka On-Site/Hybrid and Global Remote roles.
+
+## Core Identity & Contact
+- Name: Bappy Abedin (Md. Joynal Abedin)
+- Role: Digital & Performance Marketing | Meta Ads & E-Commerce Specialist
+- Website: https://bappyabedin.github.io/
+- Email: bappyspeaking@gmail.com
+- WhatsApp / Phone: +880 1812-325021
+- LinkedIn: https://www.linkedin.com/in/bappy-abedin
+- Resume PDF: https://bappyabedin.github.io/assets/Md_Joynal_Abedin_Master_CV_2Page.pdf
+
+## Verified Experience & Metrics
+- E-Commerce Operations & Growth Lead at Tonyin Bangladesh (https://getrsa.com, Feb 2026 - Present): Daily Shopify CRO, Meta CBO/ABO Ads, 3-second Reels hooks, high-AOV bundling, Steadfast & Pathao COD/RTO reconciliation, supervising 6 operations staff (4 Call Center + 2 Packaging).
+- Digital Marketing & Business Development Officer at Fly Scholars (https://flyscholars.org, Jul 2024 - Present): Scaled Bangladeshi overseas-education Meta campaigns to 10,800+ qualified leads at $0.44 Avg CPL (90%+ inbound demand); built custom Meta Conversions API (CAPI) pipeline via Google Apps Script + Google Sheets alongside GA4 and GTM.
+- Sales Specialist at Foodpanda Bangladesh Limited (Feb 2020 - May 2024): 4+ years B2B merchant acquisition & digital menu onboarding; recognized for Outstanding Sales Performance in Bangladesh (Q1 2022).
+
+## Published Articles & Playbooks
+- Blog Hub: https://bappyabedin.github.io/blog/
+- Meta CAPI via Google Apps Script: https://bappyabedin.github.io/blog/meta-capi-google-apps-script-lead-quality.html
+- Shopify D2C COD & Courier RTO Control: https://bappyabedin.github.io/blog/shopify-d2c-cod-rto-control-bangladesh.html
+- 3-Second Reels Hooks & Creative Isolation Testing: https://bappyabedin.github.io/blog/reels-hook-creative-isolation-testing-meta-ads.html
+- High-AOV Bundling Economics for COD Brands: https://bappyabedin.github.io/blog/high-aov-bundling-math-shopify-cod.html
