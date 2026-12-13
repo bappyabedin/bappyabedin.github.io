@@ -1400,12 +1400,27 @@
       background: var(--white);
       border: 1px solid var(--slate-200);
       border-radius: var(--radius-lg);
-      padding: 24px;
+      overflow: hidden;
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      gap: 10px;
       transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .blog-card-thumb {
+      width: 100%;
+      aspect-ratio: 1200 / 630;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .blog-card-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex-grow: 1;
     }
 
     .blog-card:hover {
@@ -1627,9 +1642,9 @@
         </div>
 
         <div class="filter-tabs" role="tablist" aria-label="Filter creative samples">
-          <button class="tab-btn gallery-tab active" data-gallery="all" type="button">All Creatives (6)</button>
-          <button class="tab-btn gallery-tab" data-gallery="d2c" type="button">D2C E-Commerce Ads (4)</button>
-          <button class="tab-btn gallery-tab" data-gallery="leadgen" type="button">Lead Gen Creatives (2)</button>
+          <button class="tab-btn gallery-tab active" data-gallery="all" type="button">All Creatives (12)</button>
+          <button class="tab-btn gallery-tab" data-gallery="d2c" type="button">D2C E-Commerce Ads (8)</button>
+          <button class="tab-btn gallery-tab" data-gallery="leadgen" type="button">Lead Gen Creatives (4)</button>
         </div>
 
         <div class="gallery-grid">
@@ -1714,6 +1729,90 @@
               </div>
               <h3>Leicester Postgraduate Funnel Creative</h3>
               <p>Consistent purple/gold brand system driving high-intent student counseling inquiries.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="d2c" data-title="Waterless Graphene Gloss Proof Creative" data-brand="Kombat Graphene Detail Spray — D2C Feed Ad" data-note="Positions Graphene Detail Spray around waterless shine ('Keeps the car clean without washing') using dark-surface beading photography to catch premium car owners scrolling Meta feeds.">
+            <div class="work-thumb">
+              <img src="assets/samples/kombat-graphene-waterless.jpg" alt="Kombat Graphene Detail Spray waterless shine advertisement creative" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Waterless Care &bull; Product Demo</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>Graphene Waterless Spray Showcase</h3>
+              <p>In-action microfiber buffing shot built to communicate effortless hydrophobic gloss.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="d2c" data-title="Before & After Paint Gloss Transformation Ad" data-brand="Kombat Graphene Detail Spray — Conversion Ad" data-note="Classic 50/50 hood comparison contrasting dull dust-spotted paint against mirror-gloss reflection on a red performance hood—built for cold prospecting and retargeting.">
+            <div class="work-thumb">
+              <img src="assets/samples/kombat-before-after-red.jpg" alt="Before and after paint gloss restoration ad creative" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Before / After &bull; Prospecting</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>50/50 Paint Gloss Transformation</h3>
+              <p>Zero-clutter side-by-side paint clarity proof paired with microfiber applicator framing.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="d2c" data-title="Waterspot Remover Split-Surface Creative" data-brand="Kombat Waterspot Remover — D2C Ad" data-note="Shows dried mineral hard-water spots vs. spotless clearcoat on a single trunk panel to visually diagnose the problem in 1 second.">
+            <div class="work-thumb">
+              <img src="assets/samples/kombat-waterspot-remover.jpg" alt="Kombat Waterspot Remover mineral stain removal ad creative" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Problem-Solution &bull; Mineral Stain</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>Hard-Water Stain Removal Proof</h3>
+              <p>Direct surface contrast demonstrating fast mineral spot removal on dark clearcoat.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="d2c" data-title="3-Step Rust Decontamination Process Ad" data-brand="Tonyin Iron Out — getrsa.com" data-note="Visual 3-step funnel ('01 Wash -> 02 Iron Decontamination -> 03 Clean') with direct getrsa.com storefront branding and hotline number for COD buyers.">
+            <div class="work-thumb">
+              <img src="assets/samples/tonyin-iron-out-3step.jpg" alt="Tonyin Iron Out 3-step rust decontamination ad creative" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">3-Step How-To &bull; getrsa.com</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>Iron Decontamination 3-Step Ad</h3>
+              <p>Educational 3-panel workflow reducing buyer hesitation before Shopify COD checkout.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="leadgen" data-title="Bangor University Wales £6,000 Scholarship Ad" data-brand="Fly Scholars — UK Study Lead Gen" data-note="University-specific UK study creative featuring Bangor University campus photography, £6,000 PG scholarship callout, and April/May intake urgency.">
+            <div class="work-thumb">
+              <img src="assets/samples/flyscholars-bangor-uk.jpg" alt="Fly Scholars Bangor University Wales scholarship lead generation ad" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Meta Lead Gen &bull; Wales UK</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>Bangor University £6,000 Intake Ad</h3>
+              <p>High-contrast scholarship poster built to capture qualified UK PG counseling leads.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="leadgen" data-title="UK Second Master's 65% Scholarship Campaign" data-brand="Fly Scholars — Meta Conversion Ad" data-note="Highlights 'Second Master's in the UK — 65% Scholarship', 2-day weekly flexibility, and zero service charge to pre-qualify serious graduate prospects.">
+            <div class="work-thumb">
+              <img src="assets/samples/flyscholars-masters-65.jpg" alt="Fly Scholars UK Second Master's 65 percent scholarship creative" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">High-Intent Hook &bull; UK PG</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>65% Scholarship Value-Prop Poster</h3>
+              <p>Scannable 3-pillar qualification bar designed to drive high-intent student form fills.</p>
             </div>
           </article>
         </div>
@@ -1955,43 +2054,55 @@
 
         <div class="blog-home-grid">
           <a class="blog-card" href="blog/meta-capi-google-apps-script-lead-quality.html">
-            <div class="blog-meta-top">
-              <span class="case-tag" style="margin-bottom:0;">Meta CAPI &amp; Tracking</span>
-              <span>5 min read</span>
+            <img class="blog-card-thumb" src="assets/blog/meta-capi-apps-script-cover.jpg" alt="Meta Conversions API (CAPI) via Google Sheets and Apps Script architecture banner" loading="lazy">
+            <div class="blog-card-body">
+              <div class="blog-meta-top">
+                <span class="case-tag" style="margin-bottom:0;">Meta CAPI &amp; Tracking</span>
+                <span>5 min read</span>
+              </div>
+              <h3>How to Stop Junk Meta Leads Using Google Sheets, Apps Script &amp; Meta CAPI</h3>
+              <p>Why browser Pixel tracking falls short for Lead Ads—and how an offline verification webhook improves lead quality.</p>
+              <span class="blog-read-cta">Read Playbook &rarr;</span>
             </div>
-            <h3>How to Stop Junk Meta Leads Using Google Sheets, Apps Script &amp; Meta CAPI</h3>
-            <p>Why browser Pixel tracking falls short for Lead Ads—and how an offline verification webhook improves lead quality.</p>
-            <span class="blog-read-cta">Read Playbook &rarr;</span>
           </a>
 
           <a class="blog-card" href="blog/shopify-d2c-cod-rto-control-bangladesh.html">
-            <div class="blog-meta-top">
-              <span class="case-tag" style="margin-bottom:0;">Shopify D2C &amp; Ops</span>
-              <span>5 min read</span>
+            <img class="blog-card-thumb" src="assets/blog/shopify-cod-rto-cover.jpg" alt="Shopify COD verification and courier RTO control workflow banner" loading="lazy">
+            <div class="blog-card-body">
+              <div class="blog-meta-top">
+                <span class="case-tag" style="margin-bottom:0;">Shopify D2C &amp; Ops</span>
+                <span>5 min read</span>
+              </div>
+              <h3>Cutting Fake Orders &amp; Courier RTO Losses in Bangladesh Shopify D2C Stores</h3>
+              <p>A 4-layer workflow connecting pre-dispatch call center screening with Steadfast &amp; Pathao parcel reconciliation.</p>
+              <span class="blog-read-cta">Read Playbook &rarr;</span>
             </div>
-            <h3>Cutting Fake Orders &amp; Courier RTO Losses in Bangladesh Shopify D2C Stores</h3>
-            <p>A 4-layer workflow connecting pre-dispatch call center screening with Steadfast &amp; Pathao parcel reconciliation.</p>
-            <span class="blog-read-cta">Read Playbook &rarr;</span>
           </a>
 
           <a class="blog-card" href="blog/reels-hook-creative-isolation-testing-meta-ads.html">
-            <div class="blog-meta-top">
-              <span class="case-tag" style="margin-bottom:0;">Creative Strategy</span>
-              <span>4 min read</span>
+            <img class="blog-card-thumb" src="assets/blog/reels-hook-testing-cover.jpg" alt="3-second Reels hooks and creative isolation testing framework banner" loading="lazy">
+            <div class="blog-card-body">
+              <div class="blog-meta-top">
+                <span class="case-tag" style="margin-bottom:0;">Creative Strategy</span>
+                <span>4 min read</span>
+              </div>
+              <h3>3-Second Reels Hooks &amp; Creative Isolation Testing in Meta Ads Manager</h3>
+              <p>Separating modular video hooks from copy variables—plus why morning snapshots and CBO starvation trap media buyers.</p>
+              <span class="blog-read-cta">Read Playbook &rarr;</span>
             </div>
-            <h3>3-Second Reels Hooks &amp; Creative Isolation Testing in Meta Ads Manager</h3>
-            <p>Separating modular video hooks from copy variables—plus why morning snapshots and CBO starvation trap media buyers.</p>
-            <span class="blog-read-cta">Read Playbook &rarr;</span>
           </a>
 
           <a class="blog-card" href="blog/high-aov-bundling-math-shopify-cod.html">
-            <div class="blog-meta-top">
-              <span class="case-tag" style="margin-bottom:0;">E-Commerce CRO</span>
-              <span>4 min read</span>
+            <img class="blog-card-thumb" src="assets/blog/bundling-aov-math-cover.jpg" alt="High-AOV Shopify multi-SKU bundling economics banner" loading="lazy">
+            <div class="blog-card-body">
+              <div class="blog-meta-top">
+                <span class="case-tag" style="margin-bottom:0;">E-Commerce CRO</span>
+                <span>4 min read</span>
+              </div>
+              <h3>Why Single-Product COD Ads Lose Margin (And How Multi-SKU Bundles Fix Profit)</h3>
+              <p>Unit economics behind high-AOV Shopify bundles, creative price anchoring, and fixed delivery overhead.</p>
+              <span class="blog-read-cta">Read Playbook &rarr;</span>
             </div>
-            <h3>Why Single-Product COD Ads Lose Margin (And How Multi-SKU Bundles Fix Profit)</h3>
-            <p>Unit economics behind high-AOV Shopify bundles, creative price anchoring, and fixed delivery overhead.</p>
-            <span class="blog-read-cta">Read Playbook &rarr;</span>
           </a>
         </div>
       </div>
