@@ -1326,8 +1326,8 @@
 
     .video-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
       margin-bottom: 42px;
     }
 
@@ -1486,9 +1486,6 @@
     }
 
     @media (max-width: 1120px) {
-      .video-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
       .sys-grid {
         grid-template-columns: repeat(2, 1fr);
       }
@@ -1514,12 +1511,9 @@
 
       .cases-grid,
       .gallery-grid,
-      .sys-grid {
-        grid-template-columns: 1fr;
-      }
-
+      .sys-grid,
       .video-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
       }
 
       .blog-home-grid {
@@ -1900,22 +1894,6 @@
         </div>
 
         <div class="video-grid">
-          <article class="video-card">
-            <div class="video-player-wrap">
-              <video controls playsinline preload="metadata" poster="assets/videos/ghorer-bazar-reel-v3.jpg">
-                <source src="assets/videos/ghorer-bazar-reel-v3.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-body">
-              <div class="sys-meta-row">
-                <span class="work-brand">D2C Food Reel &bull; Ghorer Bazar</span>
-                <span class="ai-badge">AI-Assisted Edit</span>
-              </div>
-              <h4>Ghorer Bazar HoneyNuts &mdash; UI Motion Reel (v3)</h4>
-              <p>47s vertical Meta ad cut with zero-pause tightening, animated Bangla word-timed captions, motion UI overlays, and paced hook transitions.</p>
-            </div>
-          </article>
-
           <article class="video-card">
             <div class="video-player-wrap">
               <video controls playsinline preload="metadata" poster="assets/videos/ghorer-bazar-before-after.jpg">

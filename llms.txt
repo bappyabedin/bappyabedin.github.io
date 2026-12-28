@@ -19,7 +19,7 @@
 
 ## AI-Assisted Software, Video & Automation Systems
 - BanglaMotion Studio v1.1 (Electron + React + Canvas 2D) & Ed25519 Hardware-Locked License Server (Node.js)
-- D2C Video Production Pipelines (Remotion + FFmpeg): Edited retention Reels for Ghorer Bazar (including UI Motion Reel & Before/After showcase), Kombat 850 GSM Towel, and ShahiFood Doi & Gur Combos
+- D2C Video Production Pipelines (Remotion + FFmpeg): Edited retention Reels for Ghorer Bazar (Before/After UI Motion showcase), Kombat 850 GSM Towel, and ShahiFood Doi & Gur Combos
 - WishBold AI Auto-Blogger (Python + Gemini 2.5 + Google Blogger API v3 + Pinterest CSV), Top-20 WhatsApp Catalog Dashboard, ShahiFood Mela Google Sheets Form, Amazon KDP 300-DPI Full-Wrap & Large-Print System, and dry-run Python Crypto/Forex simulator UIs
 
 ## Published Articles & Playbooks
