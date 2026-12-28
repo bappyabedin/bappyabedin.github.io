@@ -9,12 +9,18 @@
 - Email: bappyspeaking@gmail.com
 - WhatsApp / Phone: +880 1812-325021
 - LinkedIn: https://www.linkedin.com/in/bappy-abedin
-- Resume PDF: https://bappyabedin.github.io/assets/Md_Joynal_Abedin_Master_CV_2Page.pdf
+- Resume PDF (With Photo / EU & Direct): https://bappyabedin.github.io/assets/Md_Joynal_Abedin_Master_CV_2Page.pdf
+- Resume PDF (ATS Photo-Free / Global Remote): https://bappyabedin.github.io/assets/Md_Joynal_Abedin_Master_CV_2Page_ATS_NoPhoto.pdf
 
 ## Verified Experience & Metrics
 - E-Commerce Operations & Growth Lead at Tonyin Bangladesh (https://getrsa.com, Feb 2026 - Present): Daily Shopify CRO, Meta CBO/ABO Ads, 3-second Reels hooks, high-AOV bundling, Steadfast & Pathao COD/RTO reconciliation, supervising 6 operations staff (4 Call Center + 2 Packaging).
 - Digital Marketing & Business Development Officer at Fly Scholars (https://flyscholars.org, Jul 2024 - Present): Scaled Bangladeshi overseas-education Meta campaigns to 10,800+ qualified leads at $0.44 Avg CPL (90%+ inbound demand); built custom Meta Conversions API (CAPI) pipeline via Google Apps Script + Google Sheets alongside GA4 and GTM.
 - Sales Specialist at Foodpanda Bangladesh Limited (Feb 2020 - May 2024): 4+ years B2B merchant acquisition & digital menu onboarding; recognized for Outstanding Sales Performance in Bangladesh (Q1 2022).
+
+## AI-Assisted Software, Video & Automation Systems
+- BanglaMotion Studio v1.1 (Electron + React + Canvas 2D) & Ed25519 Hardware-Locked License Server (Node.js)
+- D2C Video Production Pipelines (Remotion + FFmpeg): Edited retention Reels for Ghorer Bazar (including UI Motion Reel & Before/After showcase), Kombat 850 GSM Towel, and ShahiFood Doi & Gur Combos
+- WishBold AI Auto-Blogger (Python + Gemini 2.5 + Google Blogger API v3 + Pinterest CSV), Top-20 WhatsApp Catalog Dashboard, ShahiFood Mela Google Sheets Form, Amazon KDP 300-DPI Full-Wrap & Large-Print System, and dry-run Python Crypto/Forex simulator UIs
 
 ## Published Articles & Playbooks
 - Blog Hub: https://bappyabedin.github.io/blog/

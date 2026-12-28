@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bappy Abedin (Md. Joynal Abedin) | Meta Ads &amp; Shopify Pro</title>
-  <meta name="description" content="Official portfolio of Bappy Abedin (Md. Joynal Abedin) — Meta Ads, CAPI &amp; Shopify E-Commerce Specialist (6+ yrs). Scaled 10,800+ leads @ $0.44 CPL.">
-  <meta name="keywords" content="Bappy Abedin, Md. Joynal Abedin, Bappy Abedin Portfolio, Digital Marketing Specialist Bangladesh, Meta Ads Specialist, Performance Marketing, Shopify E-Commerce Manager, Meta Conversions API CAPI, Google Tag Manager GTM, Google Analytics 4 GA4, Conversion Rate Optimization CRO, Remote Media Buyer">
+  <meta name="description" content="Official portfolio of Bappy Abedin (Md. Joynal Abedin) — Meta Ads, Shopify D2C CRO, Video Recuts &amp; AI-Assisted Growth Systems (6+ yrs). 10,800+ leads @ $0.44 CPL.">
+  <meta name="keywords" content="Bappy Abedin, Md. Joynal Abedin, Bappy Abedin Portfolio, Digital Marketing Specialist Bangladesh, Meta Ads Specialist, Performance Marketing, Shopify E-Commerce Manager, Meta Conversions API CAPI, AI-Assisted Software Builder, Video Editing Remotion, Conversion Rate Optimization CRO, Remote Media Buyer">
   <meta name="author" content="Bappy Abedin (Md. Joynal Abedin)">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://bappyabedin.github.io/">
@@ -47,7 +47,7 @@
         "@id": "https://bappyabedin.github.io/#webpage",
         "url": "https://bappyabedin.github.io/",
         "isPartOf": {"@id": "https://bappyabedin.github.io/#website"},
-        "dateModified": "2026-12-13",
+        "dateModified": "2026-12-28",
         "mainEntity": {"@id": "https://bappyabedin.github.io/#person"}
       },
       {
@@ -292,13 +292,13 @@
     .lightbox-card {
       background: var(--white);
       border-radius: 18px;
-      max-width: 780px;
+      max-width: 980px;
       width: 100%;
       overflow: hidden;
       box-shadow: var(--shadow-lg);
       position: relative;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.28fr 0.72fr;
     }
 
     .lightbox-img-wrap {
@@ -394,9 +394,11 @@
       align-items: center;
       gap: 10px;
       font-weight: 800;
-      font-size: 1.08rem;
+      font-size: 1.05rem;
       color: var(--white);
       letter-spacing: -0.01em;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .brand-mark {
@@ -416,15 +418,16 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 18px;
       list-style: none;
     }
 
     .nav-links a {
-      font-size: 0.92rem;
+      font-size: 0.89rem;
       font-weight: 600;
       color: #CBD5E1;
       transition: color 0.18s ease;
+      white-space: nowrap;
     }
 
     .nav-links a:hover {
@@ -509,6 +512,20 @@
       color: var(--white);
       padding: 64px 0 92px;
       position: relative;
+    }
+
+    .hero-grid > *,
+    .about-grid > *,
+    .kpi-grid > *,
+    .video-grid > *,
+    .sys-grid > *,
+    .gallery-grid > *,
+    .cases-grid > *,
+    .skills-grid > *,
+    .exp-cred-grid > *,
+    .blog-home-grid > *,
+    .contact-grid > * {
+      min-width: 0;
     }
 
     .hero-grid {
@@ -1264,9 +1281,217 @@
       z-index: 999;
     }
 
-    .toast.show {
+      .toast.show {
       opacity: 1;
       transform: translateY(0);
+    }
+
+    /* AI-Assisted Systems, Software & Video Showcase */
+    .ai-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #4338CA;
+      background: #EEF2FF;
+      border: 1px solid #C7D2FE;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .sub-block-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 26px 0 18px;
+    }
+
+    .sub-block-head h3 {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .sub-block-head p {
+      font-size: 0.92rem;
+      color: var(--slate-600);
+      margin-top: 3px;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 42px;
+    }
+
+    .video-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--blue-400);
+    }
+
+    .video-player-wrap {
+      background: #090D16;
+      aspect-ratio: 9 / 16;
+      max-height: 410px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .video-player-wrap video {
+      width: 100%;
+      max-width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      background: #090D16;
+    }
+
+    .video-body {
+      padding: 15px 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+
+    .video-body h4 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.3;
+    }
+
+    .video-body p {
+      font-size: 0.85rem;
+      color: var(--slate-600);
+      line-height: 1.48;
+      flex-grow: 1;
+    }
+
+    .sys-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .sys-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .sys-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--blue-500);
+    }
+
+    .sys-card.hidden {
+      display: none;
+    }
+
+    .sys-thumb {
+      aspect-ratio: 16 / 10;
+      background: #0B101B;
+      border-bottom: 1px solid var(--slate-200);
+      overflow: hidden;
+    }
+
+    .sys-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .sys-card:hover .sys-thumb img {
+      transform: scale(1.03);
+    }
+
+    .sys-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+
+    .sys-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .sys-body h4 {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.3;
+    }
+
+    .sys-body p {
+      font-size: 0.87rem;
+      color: var(--slate-600);
+      line-height: 1.5;
+      flex-grow: 1;
+    }
+
+    .ai-note-banner {
+      background: linear-gradient(135deg, #EEF2FF 0%, #EFF6FF 100%);
+      border: 1px solid #BFDBFE;
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      font-size: 0.92rem;
+      color: var(--slate-800);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .ai-note-banner strong {
+      color: var(--navy-900);
+    }
+
+    @media (max-width: 1120px) {
+      .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .sys-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     /* Responsive Breakpoints */
@@ -1288,8 +1513,13 @@
       }
 
       .cases-grid,
-      .gallery-grid {
+      .gallery-grid,
+      .sys-grid {
         grid-template-columns: 1fr;
+      }
+
+      .video-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
 
       .blog-home-grid {
@@ -1356,8 +1586,22 @@
         text-align: center;
       }
 
-      .kpi-grid {
+      .kpi-grid,
+      .video-grid {
         grid-template-columns: 1fr;
+      }
+
+      .ai-note-banner {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .nav-inner {
+        gap: 10px;
+      }
+
+      .brand span:not(.brand-mark) {
+        font-size: 0.96rem;
       }
     }
 
@@ -1504,8 +1748,9 @@
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
-        <li><a href="#work-samples">Creative Samples</a></li>
-        <li><a href="#case-studies">Case Studies</a></li>
+        <li><a href="#ai-systems">AI &amp; Videos</a></li>
+        <li><a href="#work-samples">Creatives</a></li>
+        <li><a href="#case-studies">Cases</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#blog">Blog</a></li>
@@ -1530,13 +1775,13 @@
             <span class="dot-live" aria-hidden="true"></span>
             <span>Available: Full-Time (Dhaka On-Site / Hybrid) &amp; Global Remote</span>
           </div>
-          <div class="eyebrow">Digital &amp; Performance Marketing &bull; Meta Ads &bull; Shopify E-Commerce</div>
-          <h1>Bappy Abedin <span class="hero-legal-name">Md. Joynal Abedin &bull; Performance Marketer &amp; D2C Growth Lead</span></h1>
+          <div class="eyebrow">Performance Marketing &bull; Shopify D2C &bull; AI-Assisted Growth Builder</div>
+          <h1>Bappy Abedin <span class="hero-legal-name">Md. Joynal Abedin &bull; Performance Marketer, E-Commerce Lead &amp; AI-Assisted System Builder</span></h1>
           <p class="hero-sub">
-            Turning Paid Social, Server-Side Meta CAPI &amp; Storefront CRO into Measurable Revenue and Qualified Leads.
+            Turning Paid Social, AI-Assisted Software &amp; Video Automation, Server-Side CAPI, and Shopify CRO into Measurable Revenue.
           </p>
           <p class="hero-desc">
-            6+ years of commercial experience—combining 4+ years of digital marketplace operations at <strong>Foodpanda</strong> with 2.5+ years managing <strong>Meta Ads (Facebook &amp; Instagram)</strong>, <strong>Google Analytics 4 / GTM</strong>, short-form Reels creatives, and <strong>Shopify / WordPress</strong> growth funnels.
+            6+ years of commercial experience—combining 4+ years of digital marketplace operations at <strong>Foodpanda</strong> with 2.5+ years scaling <strong>Meta Ads (FB &amp; IG)</strong>, <strong>Google Analytics 4 / GTM / CAPI</strong>, short-form Reels recuts, <strong>Shopify / WordPress</strong> funnels, and custom <strong>AI-assisted internal tools, desktop apps &amp; video pipelines</strong>.
           </p>
 
           <div class="hero-cta-group">
@@ -1583,12 +1828,12 @@
           <div class="kpi-label">Commercial background: 4+ yrs Foodpanda Ops &amp; 2.5+ yrs Paid Social &amp; D2C</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-val">Meta CAPI + GA4</div>
-          <div class="kpi-label">Custom Google Apps Script webhook feeding verified lead signals to Meta</div>
+          <div class="kpi-val">AI Systems + Video</div>
+          <div class="kpi-label">Built CapCut title desktop app, Remotion reels, CAPI webhooks &amp; ops tools</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-val">6-Staff Ops Lead</div>
-          <div class="kpi-label">Supervising 4 Call Center + 2 Packaging staff for Shopify CRO &amp; RTO control</div>
+          <div class="kpi-val">CAPI + 6-Staff Ops</div>
+          <div class="kpi-label">Apps Script Meta CAPI, Shopify CRO &amp; 4 Call Center + 2 Packaging staff</div>
         </div>
       </div>
     </section>
@@ -1598,7 +1843,7 @@
       <div class="container">
         <div class="sec-head">
           <div class="sec-kicker">About Me</div>
-          <h2>Bridging Paid Media Buying with Real Backend Revenue</h2>
+          <h2>Bridging Paid Media Buying with AI-Assisted Engineering &amp; Revenue</h2>
         </div>
 
         <div class="about-grid">
@@ -1607,7 +1852,7 @@
               I am a <strong>Digital &amp; Performance Marketing, Meta Ads, and E-Commerce Specialist</strong> based in Mirpur 10, Dhaka, Bangladesh—supporting D2C brands and service businesses locally and internationally.
             </p>
             <p>
-              Most media buyers stop at Ads Manager click metrics. Across my roles at <strong>Tonyin Bangladesh (getrsa.com)</strong>, <strong>Fly Scholars (flyscholars.org)</strong>, and <strong>Foodpanda Bangladesh</strong>, I manage the complete revenue chain: from scripting 3-second Reels hooks and isolating ad tests, to engineering server-side <strong>Meta Conversions API (CAPI)</strong> tracking, customizing <strong>Shopify &amp; WordPress</strong> landing pages, structuring high-AOV product bundles, and reconciling Steadfast &amp; Pathao courier dispatches to stop fake-order RTO losses.
+              Most media buyers stop at Ads Manager click metrics. Across my roles at <strong>Tonyin Bangladesh (getrsa.com)</strong>, <strong>Fly Scholars (flyscholars.org)</strong>, and <strong>Foodpanda Bangladesh</strong>, I manage the complete revenue chain AND leverage modern AI coding/automation workflows to build real operational systems: from scripting 3-second Reels hooks and programmatically rendering retention-edited videos, to building desktop CapCut title tools, WhatsApp sales dashboards, server-side <strong>Meta Conversions API (CAPI)</strong> webhooks, high-AOV <strong>Shopify</strong> bundle CRO, and automated Steadfast &amp; Pathao COD reconciliation.
             </p>
           </div>
 
@@ -1620,11 +1865,11 @@
               </li>
               <li>
                 <span class="pillar-num">02</span>
-                <div><strong>Modular Creative Testing:</strong> Isolate 3-second opening hooks, edited video recuts, and static/carousel variants inside clean CBO/ABO structures to stabilize CTR &amp; CPA.</div>
+                <div><strong>Retention Video &amp; Creative Systems:</strong> Script 3-second hooks, cut Bangla-captioned motion reels with Remotion/FFmpeg &amp; CapCut workflows, and isolate static/video variables inside clean CBO/ABO tests.</div>
               </li>
               <li>
                 <span class="pillar-num">03</span>
-                <div><strong>Storefront &amp; Margin Control:</strong> Customize Shopify bundle layouts for higher Average Order Value (AOV) and pair tele-sales confirmation with courier RTO reconciliation.</div>
+                <div><strong>AI-Assisted Tools &amp; Margin Control:</strong> Build practical internal dashboards, Shopify bundle layouts, call-center scripts, and automated courier sheets that multiply team output without agency bloat.</div>
               </li>
             </ul>
           </div>
@@ -1632,19 +1877,296 @@
       </div>
     </section>
 
+    <!-- AI-Assisted Software, Automation & Video Showcase -->
+    <section class="section section-alt" id="ai-systems">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">AI-Assisted Engineering &amp; Video Lab</div>
+          <h2>Custom Software, Automation Dashboards &amp; Edited Reels</h2>
+          <p>Beyond running ad accounts, I collaborate with AI coding &amp; media workflows to design, build, and ship desktop software, WhatsApp catalog tools, automated content pipelines, and retention-edited D2C videos.</p>
+        </div>
+
+        <div class="ai-note-banner">
+          <span class="ai-badge">100% Transparent Workflow</span>
+          <div><strong>Built with AI-Assisted Engineering:</strong> Every software tool, script, dashboard, and programmatic video pipeline below was designed, directed, and iteratively shipped by Bappy using AI-assisted workflows (React/Electron, Node.js, Remotion, FFmpeg, Google Apps Script &amp; Python)—solving real marketing, content, and operations bottlenecks faster.</div>
+        </div>
+
+        <div class="sub-block-head">
+          <div>
+            <h3>Edited D2C Video Ads &amp; Before/After Motion Reels</h3>
+            <p>Playable 9:16 Meta Reels featuring 3-second visual hooks, Bangla word-timed captions, HUD callouts, and raw-vs-edited transformations.</p>
+          </div>
+          <span class="ai-badge">FFmpeg + Remotion + AI Workflow</span>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-player-wrap">
+              <video controls playsinline preload="metadata" poster="assets/videos/ghorer-bazar-reel-v3.jpg">
+                <source src="assets/videos/ghorer-bazar-reel-v3.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">D2C Food Reel &bull; Ghorer Bazar</span>
+                <span class="ai-badge">AI-Assisted Edit</span>
+              </div>
+              <h4>Ghorer Bazar HoneyNuts &mdash; UI Motion Reel (v3)</h4>
+              <p>47s vertical Meta ad cut with zero-pause tightening, animated Bangla word-timed captions, motion UI overlays, and paced hook transitions.</p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-player-wrap">
+              <video controls playsinline preload="metadata" poster="assets/videos/ghorer-bazar-before-after.jpg">
+                <source src="assets/videos/ghorer-bazar-before-after.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Transformation Proof &bull; 30s</span>
+                <span class="ai-badge">Before vs After</span>
+              </div>
+              <h4>Ghorer Bazar &mdash; Raw Footage vs. Edited Reel</h4>
+              <p>Side-by-side comparison showing unedited talking-head footage transformed into a dynamic UI-motion social ad built for hold rate.</p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-player-wrap">
+              <video controls playsinline preload="metadata" poster="assets/videos/kombat-towel-850gsm-reel.jpg">
+                <source src="assets/videos/kombat-towel-850gsm-reel.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Car Care Ad &bull; getrsa.com</span>
+                <span class="ai-badge">AI-Assisted Edit</span>
+              </div>
+              <h4>Kombat 850 GSM Microfiber Towel &mdash; D2C Hook Cut</h4>
+              <p>Contrast-led D2C ad comparing ordinary cloth vs. 850 GSM drying towel with Bangla captions tailored for Meta Reels performance testing.</p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-player-wrap">
+              <video controls playsinline preload="metadata" poster="assets/videos/shahifood-doi-gur-reel.jpg">
+                <source src="assets/videos/shahifood-doi-gur-reel.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">F&amp;B Combo Ad &bull; Remotion</span>
+                <span class="ai-badge">Remotion 9:16</span>
+              </div>
+              <h4>ShahiFood Doi &amp; Patali Gur Combo Master Reel</h4>
+              <p>Programmatically rendered 9:16 Remotion + FFmpeg reel pairing mouthwatering product B-roll with glowing Bengali captions and combo price badges.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="sub-block-head">
+          <div>
+            <h3>AI-Assisted Software, Dashboards, Storefronts &amp; Publishing Systems</h3>
+            <p>Inspect real application interfaces, licensing tools, sales dashboards, Shopify storefronts, and publishing layouts built with AI assistance. Click any card to inspect full-screen.</p>
+          </div>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter AI systems">
+          <button class="tab-btn sys-tab active" data-sysfilter="all" type="button">All Systems (9)</button>
+          <button class="tab-btn sys-tab" data-sysfilter="software" type="button">Software &amp; Quant Prototypes (4)</button>
+          <button class="tab-btn sys-tab" data-sysfilter="ops" type="button">Storefront &amp; Sales Tools (3)</button>
+          <button class="tab-btn sys-tab" data-sysfilter="publishing" type="button">KDP Publishing System (2)</button>
+        </div>
+
+        <div class="sys-grid">
+          <article class="sys-card" data-scat="software" data-title="BanglaMotion Studio v1.1 — CapCut Title Desktop App" data-brand="AI-Assisted Desktop Software (Electron + React + Canvas 2D)" data-note="Commercial Windows desktop studio built to solve Bangla animated typography limitations in CapCut. Features 64 pro presets across 14 folders, Bijoy-to-Unicode conversion, transparent Alpha WebM export, synthesized WAV SFX audio, and 1-click preset installation.">
+            <div class="sys-thumb">
+              <img src="assets/projects/banglamotion-studio-ui.jpg" alt="BanglaMotion Studio desktop application dark UI with Bangla animated title presets" loading="lazy">
+            </div>
+            <div class="sys-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Desktop App &bull; CapCut Companion</span>
+                <span class="ai-badge">AI-Assisted Build</span>
+              </div>
+              <h4>BanglaMotion Studio v1.1</h4>
+              <p>Windows Electron + React title studio with 64 pro presets, Bijoy-to-Unicode support, Alpha WebM export &amp; Web Audio SFX.</p>
+              <div class="case-tags-row">
+                <span class="mini-chip">Electron</span>
+                <span class="mini-chip">React &amp; Vite</span>
+                <span class="mini-chip">Canvas 2D</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="sys-card" data-scat="software" data-title="BanglaMotion Ed25519 License Server &amp; Admin Panel" data-brand="AI-Assisted Licensing API (Node.js + Cryptography)" data-note="Zero-dependency Node.js licensing backend and admin console supporting batch key issuance, bKash/Nagad payment tracking, offline Ed25519 certificate verification, and Windows MachineGuid hardware-ID binding with device reset controls.">
+            <div class="sys-thumb">
+              <img src="assets/projects/banglamotion-license-admin.jpg" alt="BanglaMotion Studio License Manager admin panel for issuing hardware-locked keys" loading="lazy">
+            </div>
+            <div class="sys-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Licensing Backend &bull; Node.js</span>
+                <span class="ai-badge">AI-Assisted Build</span>
+              </div>
+              <h4>Ed25519 Hardware-Locked License Portal</h4>
+              <p>Admin console &amp; Node.js API issuing signed offline certificates locked to Windows MachineGuid with payment logging &amp; device resets.</p>
+              <div class="case-tags-row">
+                <span class="mini-chip">Node.js</span>
+                <span class="mini-chip">Ed25519 Crypto</span>
+                <span class="mini-chip">Admin UI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="sys-card" data-scat="ops" data-title="Tonyin &amp; RSA Top-20 WhatsApp Sales Dashboard" data-brand="Internal Call-Center Tool &mdash; getrsa.com" data-note="Custom single-page dashboard enabling call-center agents to search 20 top automotive SKUs and 1-click copy structured titles, BDT prices, benefits, and live Shopify URLs directly into WhatsApp customer chats.">
+            <div class="sys-thumb">
+              <img src="assets/projects/tonyin-whatsapp-catalog.jpg" alt="Tonyin Top 20 WhatsApp Catalog Dashboard for call-center sales agents" loading="lazy">
+            </div>
+            <div class="sys-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Tele-Sales Tool &bull; getrsa.com</span>
+                <span class="ai-badge">AI-Assisted Tool</span>
+              </div>
+              <h4>Top-20 WhatsApp Catalog Dashboard</h4>
+              <p>Filterable SKU console built for 4 call-center agents to copy structured prices, descriptions &amp; checkout links in 1 click.</p>
+              <div class="case-tags-row">
+                <span class="mini-chip">Call-Center Ops</span>
+                <span class="mini-chip">WhatsApp Sales</span>
+                <span class="mini-chip">CRO UX</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="sys-card" data-scat="ops" data-title="GetRSA High-AOV Shopify Bundle Architecture" data-brand="Shopify D2C Storefront &mdash; https://getrsa.com" data-note="Live Shopify bundle collection structured around value-anchored multi-SKU kits (Wash, Protect &amp; Shine Kit, Essential Care Combo, Interior Clean &amp; Shine Kit) to lift average order value and absorb nationwide COD delivery cost.">
+            <div class="sys-thumb">
+              <img src="assets/projects/getrsa-shopify-bundles-storefront.jpg" alt="Live Shopify bundles collection grid on getrsa.com" loading="lazy">
+            </div>
+            <div class="sys-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Live Storefront &bull; Shopify CRO</span>
+                <span class="ai-badge">AI-Assisted CRO</span>
+              </div>
+              <h4>GetRSA Multi-SKU Bundle Storefront</h4>
+              <p>AI-assisted Shopify collection &amp; offer architecture featuring savings-anchored car-care kits to increase cart size &amp; margin.</p>
+              <div class="case-tags-row">
+                <span class="mini-chip">Shopify</span>
+                <span class="mini-chip">Bundle Economics</span>
+                <span class="mini-chip">Value Anchoring</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="sys-card" data-scat="ops" data-title="ShahiFood Mela Registration &amp; Google Sheets Lead Form" data-brand="Custom Web Form + Google Apps Script Integration" data-note="Mobile-first Bengali visitor &amp; pre-order capture form connected via Google Apps Script directly into a structured Google Sheets CRM for booth follow-ups and post-event offers.">
+            <div class="sys-thumb">
+              <img src="assets/projects/shahifood-mela-form.jpg" alt="ShahiFood Bengali mobile pre-order and event lead capture web form" loading="lazy">
+            </div>
+            <div class="sys-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Lead Funnel &bull; Apps Script</span>
+                <span class="ai-badge">AI-Assisted Build</span>
+              </div>
+              <h4>Event Lead Form + Sheets Sync Pipeline</h4>
+              <p>Bengali mobile-first fair registration form wired to Google Apps Script for instant Google Sheets CRM lead capture.</p>
+              <div class="case-tags-row">
+                <span class="mini-chip">HTML/CSS</span>
+                <span class="mini-chip">Apps Script</span>
+                <span class="mini-chip">Sheets CRM</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="sys-card" data-scat="publishing" data-title="Amazon KDP Full-Wrap 300-DPI Paperback Cover" data-brand="AI-Assisted KDP Publishing System" data-note="Automated 17.430&times;11.250-inch print-ready full-wrap paperback cover built with HTML/CSS print geometry, back-cover interior previews, spine math, and typographic hierarchy.">
+            <div class="sys-thumb">
+              <img src="assets/projects/kdp-chair-yoga-cover-wrap.jpg" alt="Amazon KDP full-wrap paperback cover for Chair Yoga for Seniors Over 60" loading="lazy">
+            </div>
+            <div class="sys-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">KDP Publishing &bull; Print Design</span>
+                <span class="ai-badge">AI-Assisted System</span>
+              </div>
+              <h4>300-DPI Full-Wrap Book Cover System</h4>
+              <p>Precision HTML-to-PDF wrap engine calculating exact spine bleed, back-cover spread previews &amp; Amazon KDP compliance.</p>
+              <div class="case-tags-row">
+                <span class="mini-chip">KDP Research</span>
+                <span class="mini-chip">HTML Print CSS</span>
+                <span class="mini-chip">300 DPI PDF</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="sys-card" data-scat="publishing" data-title="80-Page Large-Print Illustrated Interior Spread" data-brand="AI-Assisted KDP Manuscript Pipeline" data-note="Publication-grade 2-page spread pairing custom illustrated pose anatomy vectors with high-legibility senior typography, progressive adaptations, and safety checklists.">
+            <div class="sys-thumb">
+              <img src="assets/projects/kdp-chair-yoga-interior-spread.jpg" alt="2-page illustrated senior exercise book interior spread layout" loading="lazy">
+            </div>
+            <div class="sys-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Manuscript Engine &bull; 80 Pages</span>
+                <span class="ai-badge">AI-Assisted System</span>
+              </div>
+              <h4>Large-Print Illustrated Book Generator</h4>
+              <p>Templated HTML-to-PDF interior engine rendering consistent anatomical diagrams, large-print cues &amp; 28-day workout trackers.</p>
+              <div class="case-tags-row">
+                <span class="mini-chip">Book Formatting</span>
+                <span class="mini-chip">Illustrated Layout</span>
+                <span class="mini-chip">Automated QA</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="sys-card" data-scat="software" data-title="CEX Crypto Arbitrage Bot &amp; Backtester UI (Dry-Run)" data-brand="AI-Assisted Python Quant Prototype (R&amp;D)" data-note="Async Python dashboard using ccxt to compare Binance, OKX, and Bybit order-book VWAP liquidity and delta-neutral funding spreads alongside a historical backtester (built for paper-trading R&amp;D).">
+            <div class="sys-thumb">
+              <img src="assets/projects/crypto-arbitrage-dashboard.jpg" alt="CEX Crypto Arbitrage Bot web dashboard showing dry-run strategy controls" loading="lazy">
+            </div>
+            <div class="sys-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Python Async R&amp;D &bull; Paper Mode</span>
+                <span class="ai-badge">AI-Assisted Prototype</span>
+              </div>
+              <h4>CEX Arbitrage &amp; Funding Monitor UI</h4>
+              <p>Python <code style="font-size:0.8em;">ccxt</code> scanner &amp; web UI testing order-book VWAP spreads, delta-neutral hedges &amp; backtests in dry-run simulation.</p>
+              <div class="case-tags-row">
+                <span class="mini-chip">Python Asyncio</span>
+                <span class="mini-chip">ccxt</span>
+                <span class="mini-chip">Backtester</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="sys-card" data-scat="software" data-title="Autonomous Forex &amp; Gold Demo Trader Dashboard" data-brand="AI-Assisted Python + aiohttp Simulation (R&amp;D)" data-note="Local web control panel analyzing 4H/1H multi-timeframe structure, ADX momentum, macro USD news bias, and 180-day historical backtests inside an isolated demo/paper simulator.">
+            <div class="sys-thumb">
+              <img src="assets/projects/forex-ai-trader-dashboard.jpg" alt="Autonomous Forex and Gold Demo Trader dashboard with risk simulator and backtest view" loading="lazy">
+            </div>
+            <div class="sys-body">
+              <div class="sys-meta-row">
+                <span class="work-brand">Quant R&amp;D &bull; Demo Simulator</span>
+                <span class="ai-badge">AI-Assisted Prototype</span>
+              </div>
+              <h4>Forex &amp; Gold Strategy Simulator UI</h4>
+              <p>Python <code style="font-size:0.8em;">aiohttp</code> dashboard combining multi-timeframe analysis, risk sizing, news filters &amp; 180-day paper backtesting.</p>
+              <div class="case-tags-row">
+                <span class="mini-chip">Python aiohttp</span>
+                <span class="mini-chip">MT5 Bridge</span>
+                <span class="mini-chip">Risk Engine</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Visual Creative Showcase -->
-    <section class="section section-alt" id="work-samples">
+    <section class="section" id="work-samples">
       <div class="container">
         <div class="sec-head">
           <div class="sec-kicker">Visual Creative Portfolio</div>
-          <h2>Real Ad Creatives Built for Clicks &amp; Conversions</h2>
-          <p>Sample performance creatives produced for D2C automotive e-commerce and overseas-education lead campaigns. Click any creative to inspect full-size.</p>
+          <h2>20 Real Ad Creatives &amp; Storefront Bundles Built to Convert</h2>
+          <p>Performance creatives, high-AOV Shopify car-care bundles from <a href="https://getrsa.com" target="_blank" rel="noopener">getrsa.com</a>, and overseas-education admission campaigns from <a href="https://flyscholars.org" target="_blank" rel="noopener">flyscholars.org</a>. Click any card to inspect full-size.</p>
         </div>
 
         <div class="filter-tabs" role="tablist" aria-label="Filter creative samples">
-          <button class="tab-btn gallery-tab active" data-gallery="all" type="button">All Creatives (12)</button>
-          <button class="tab-btn gallery-tab" data-gallery="d2c" type="button">D2C E-Commerce Ads (8)</button>
-          <button class="tab-btn gallery-tab" data-gallery="leadgen" type="button">Lead Gen Creatives (4)</button>
+          <button class="tab-btn gallery-tab active" data-gallery="all" type="button">All Creatives (20)</button>
+          <button class="tab-btn gallery-tab" data-gallery="d2c" type="button">D2C &amp; Bundles (13)</button>
+          <button class="tab-btn gallery-tab" data-gallery="leadgen" type="button">Lead Gen Creatives (7)</button>
         </div>
 
         <div class="gallery-grid">
@@ -1815,23 +2337,136 @@
               <p>Scannable 3-pillar qualification bar designed to drive high-intent student form fills.</p>
             </div>
           </article>
+
+          <article class="work-card" data-gcat="d2c" data-title="Wash, Protect &amp; Shine 5-SKU Bundle (Tk 4,950)" data-brand="GetRSA Storefront Bundle — https://getrsa.com" data-note="Flagship 5-product complete car care bundle (Bath &amp; Body Snow Foam, Revive Interior Cleaner, Pro Shield, Shine Armor, and Graphene Coating Wax) engineered with Tk 550 anchor savings to maximize Shopify AOV.">
+            <div class="work-thumb">
+              <img src="assets/samples/getrsa-wash-protect-shine-bundle.jpg" alt="GetRSA Wash Protect and Shine 5-product complete car care bundle image" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Shopify Bundle &bull; getrsa.com</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>Wash, Protect &amp; Shine 5-SKU Kit</h3>
+              <p>Flagship Tk 4,950 box bundle pairing exterior foam, interior care &amp; graphene wax.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="d2c" data-title="Essential Car Care 4-SKU Combo (Tk 3,450)" data-brand="GetRSA Storefront Bundle — https://getrsa.com" data-note="Mid-tier 4-bottle maintenance kit saving buyers Tk 350 over single SKUs—converting single-item visitors into profitable multi-bottle orders.">
+            <div class="work-thumb">
+              <img src="assets/samples/getrsa-essential-care-combo.jpg" alt="GetRSA Essential Car Care 4-product combo bundle creative" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Value Combo &bull; getrsa.com</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>Essential Care 4-Bottle Combo</h3>
+              <p>Tk 3,450 price-anchored combo lifting basket value above single-bottle COD orders.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="d2c" data-title="HydroCoat Showroom Finish 3-Item Bundle" data-brand="GetRSA / Kombat &amp; Tonyin — https://getrsa.com" data-note="Showroom Finish at Home kit pairing Kombat HydroCoat Ceramic Shampoo, Shine Armor, and Kombat drying towel for effortless weekend wash buyers.">
+            <div class="work-thumb">
+              <img src="assets/samples/getrsa-hydrocoat-gloss-bundle.jpg" alt="Kombat HydroCoat Ceramic Shampoo and Shine Armor bundle creative" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Gloss Trio &bull; getrsa.com</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>Showroom Finish HydroCoat Bundle</h3>
+              <p>Lifestyle-staged ceramic shampoo + dressing + microfiber towel bundle for Meta feeds.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="d2c" data-title="Iron &amp; Tar Paint Decontamination Kit (Tk 2,450)" data-brand="GetRSA Bundle — https://getrsa.com" data-note="Checklist-driven bundle creative combining Tonyin Iron Out + Tar Off + two microfiber towels with explicit Tk 2,600 vs Tk 2,450 savings comparison.">
+            <div class="work-thumb">
+              <img src="assets/samples/getrsa-iron-tar-decon-bundle.jpg" alt="Tonyin Iron and Tar Removal decontamination bundle creative" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Decon Kit &bull; getrsa.com</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>Iron &amp; Tar Decontamination Bundle</h3>
+              <p>Benefit-checklist creative pairing iron fallout &amp; tar removers with scratch-safe towels.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="d2c" data-title="Kombat Complete 3-Zone Car Detailing Trio" data-brand="Kombat Car Care — https://getrsa.com" data-note="3-panel split creative covering Exterior (GrapheneGlow), Interior (InnerShine), and Glass (ZeroStreak) in one cohesive full-car care offer.">
+            <div class="work-thumb">
+              <img src="assets/samples/getrsa-kombat-complete-combo.jpg" alt="Kombat Complete 3-zone exterior interior glass car care combo" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">3-Zone Bundle &bull; Kombat</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>Kombat Complete 3-Zone Trio</h3>
+              <p>Visual split showcasing Exterior, Interior &amp; Glass action shots in one 3-bottle bundle.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="leadgen" data-title="Manchester Metropolitan University Admission Day" data-brand="Fly Scholars — https://flyscholars.org" data-note="Featured speaker event poster inviting Bangladeshi students to meet MMU's Regional Development Manager with clear CAS, Guardian ranking &amp; scholarship bullets.">
+            <div class="work-thumb">
+              <img src="assets/samples/flyscholars-mmu-admission-day.jpg" alt="Fly Scholars Manchester Metropolitan University Admission Day poster" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Event Lead Gen &bull; flyscholars.org</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>MMU Spot Admission Day Poster</h3>
+              <p>Speaker-led Meta campaign creative driving walk-ins &amp; pre-booked counseling slots.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="leadgen" data-title="MMU UK Admission Fair — Live Team Proof" data-brand="Fly Scholars — https://flyscholars.org" data-note="Real event photography from Fly Scholars' Mirpur DOHS admission fair alongside the Manchester Metropolitan University representative—used for high-trust retargeting ads.">
+            <div class="work-thumb">
+              <img src="assets/samples/flyscholars-mmu-event-team.jpg" alt="Fly Scholars counseling team and university partner at Dhaka admission day" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Trust Retargeting &bull; flyscholars.org</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>UK University Fair Authority Proof</h3>
+              <p>Real university representative event photo deployed in warm lead retargeting sequences.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-gcat="leadgen" data-title="ETS TOEFL Official Collaboration Announcement" data-brand="Fly Scholars — https://flyscholars.org" data-note="Brand authority post announcing Fly Scholars' collaboration with ETS TOEFL—reinforcing credibility across warm education audiences in Bangladesh.">
+            <div class="work-thumb">
+              <img src="assets/samples/flyscholars-study-in-france-toefl.jpg" alt="Fly Scholars ETS TOEFL official partnership announcement graphic" loading="lazy">
+            </div>
+            <div class="work-body">
+              <div class="work-top-row">
+                <span class="work-brand">Partner Authority &bull; flyscholars.org</span>
+                <span class="work-zoom-hint">Expand &nearr;</span>
+              </div>
+              <h3>ETS TOEFL Collaboration Creative</h3>
+              <p>Official partner credential graphic strengthening conversion trust on warm traffic.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- Featured Case Studies -->
-    <section class="section" id="case-studies">
+    <section class="section section-alt" id="case-studies">
       <div class="container">
         <div class="sec-head">
           <div class="sec-kicker">Featured Work &amp; Architecture</div>
           <h2>Verified Case Studies &amp; Growth Systems</h2>
-          <p>Real production systems built and managed across lead generation, Shopify D2C commerce, and B2B marketplace scaling.</p>
+          <p>Real production systems built and managed across lead generation, Shopify D2C commerce, AI-assisted software &amp; video automation, and B2B marketplace scaling.</p>
         </div>
 
         <div class="filter-tabs" role="tablist" aria-label="Filter case studies">
-          <button class="tab-btn active" data-filter="all" type="button">All Systems (3)</button>
+          <button class="tab-btn active" data-filter="all" type="button">All Systems (5)</button>
           <button class="tab-btn" data-filter="paid-capi" type="button">Paid Social &amp; CAPI</button>
           <button class="tab-btn" data-filter="shopify-ops" type="button">D2C Shopify &amp; Ops</button>
+          <button class="tab-btn" data-filter="ai-engineering" type="button">AI Software &amp; Automation</button>
           <button class="tab-btn" data-filter="marketplace" type="button">Marketplace Growth</button>
         </div>
 
@@ -1880,6 +2515,36 @@
               <span class="mini-chip">B2B Acquisition</span>
               <span class="mini-chip">Catalog Onboarding</span>
               <span class="mini-chip">Cross-Functional Ops</span>
+            </div>
+          </article>
+
+          <article class="case-card" data-cat="ai-engineering">
+            <span class="case-tag">AI-Assisted Software &amp; Video</span>
+            <h3>BanglaMotion Studio &amp; Remotion 9:16 Video Engines</h3>
+            <div class="case-co">Desktop Product &amp; D2C Creative Automation (AI-Assisted)</div>
+            <div class="case-metric">64 Pro Presets &bull; Ed25519 Licensing &bull; Programmatic Reels</div>
+            <p class="case-desc">
+              Built <strong>BanglaMotion Studio</strong> (Electron + React + Canvas 2D) with transparent WebM export, Bijoy-to-Unicode text conversion, and a hardware-locked Node.js Ed25519 licensing portal. Also engineered <strong>Remotion + FFmpeg</strong> pipelines powering animated Bangla-captioned Meta Reels for <strong>Ghorer Bazar</strong>, <strong>Kombat</strong>, and <strong>ShahiFood</strong>.
+            </p>
+            <div class="case-tags-row">
+              <span class="mini-chip">Electron &amp; React</span>
+              <span class="mini-chip">Node.js Ed25519</span>
+              <span class="mini-chip">Remotion &amp; FFmpeg</span>
+            </div>
+          </article>
+
+          <article class="case-card" data-cat="ai-engineering">
+            <span class="case-tag">AI Growth &amp; Publishing Automation</span>
+            <h3>WishBold Auto-Blogger, CRM Sheets &amp; KDP Systems</h3>
+            <div class="case-co">Marketing, Content &amp; Operations Engineering (AI-Assisted)</div>
+            <div class="case-metric">End-to-End Pipelines: Blogger v3 &bull; Pinterest CSV &bull; Apps Script</div>
+            <p class="case-desc">
+              Built <strong>WishBold Auto-Blogger</strong> (Python + Gemini 2.5 + Google Blogger API v3 + Pinterest bulk CSV scheduler), Fly Scholars PowerShell batch watermark &amp; Drive utilities, automated RSA tele-sales/courier spreadsheets, KDP 300-DPI HTML-to-PDF book generators, and Python dry-run trading dashboard prototypes.
+            </p>
+            <div class="case-tags-row">
+              <span class="mini-chip">Python &amp; Gemini API</span>
+              <span class="mini-chip">Apps Script &amp; PowerShell</span>
+              <span class="mini-chip">HTML-to-PDF Systems</span>
             </div>
           </article>
         </div>
@@ -1950,6 +2615,9 @@
               <span class="skill-pill">Google Sheets &amp; Apps Script</span>
               <span class="skill-pill">Make.com</span>
               <span class="skill-pill">ChatGPT / Claude / Gemini</span>
+              <span class="skill-pill">AI-Assisted App &amp; Script Building</span>
+              <span class="skill-pill">Remotion &amp; FFmpeg Video Pipelines</span>
+              <span class="skill-pill">Python Automation (AI-Assisted)</span>
               <span class="skill-pill">Steadfast &amp; Pathao COD/RTO Reconciliation</span>
             </div>
           </div>
@@ -2041,7 +2709,8 @@
     </section>
 
     <!-- Growth Blog & Playbooks Section -->
-    <section class="section section-alt" id="blog">
+    <!-- Blog Section -->
+    <section class="section" id="blog">
       <div class="container">
         <div class="blog-head-row">
           <div class="sec-head">
@@ -2109,7 +2778,7 @@
     </section>
 
     <!-- FAQ Section (Rich SEO Context) -->
-    <section class="section" id="faq">
+    <section class="section section-alt" id="faq">
       <div class="container">
         <div class="sec-head">
           <div class="sec-kicker">Quick Answers</div>
@@ -2164,8 +2833,15 @@
           <div class="cv-links">
             <a class="cv-row" href="assets/Md_Joynal_Abedin_Master_CV_2Page.pdf" download>
               <span>
-                Download Resume (2-Page A4 PDF)
-                <small>Verified Experience, Metrics &amp; Credentials</small>
+                Master CV (With Photo &bull; 2-Page PDF)
+                <small>Recommended for EU, Direct Founder &amp; Asia Roles</small>
+              </span>
+              <span class="cv-dl-tag">Download PDF &darr;</span>
+            </a>
+            <a class="cv-row" href="assets/Md_Joynal_Abedin_Master_CV_2Page_ATS_NoPhoto.pdf" download>
+              <span>
+                Global Remote ATS CV (Photo-Free &bull; 2-Page PDF)
+                <small>Optimized for US, UK, Canada, Australia &amp; Strict ATS Portals</small>
               </span>
               <span class="cv-dl-tag">Download PDF &darr;</span>
             </a>
@@ -2246,6 +2922,24 @@
         });
       });
 
+      // AI Systems filter tabs
+      var sTabs = document.querySelectorAll(".sys-tab");
+      var sCards = document.querySelectorAll(".sys-card");
+      sTabs.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          sTabs.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          var sFilter = btn.getAttribute("data-sysfilter");
+          sCards.forEach(function (card) {
+            if (sFilter === "all" || card.getAttribute("data-scat") === sFilter) {
+              card.classList.remove("hidden");
+            } else {
+              card.classList.add("hidden");
+            }
+          });
+        });
+      });
+
       // Visual creative gallery filter tabs
       var gTabs = document.querySelectorAll(".gallery-tab");
       var wCards = document.querySelectorAll(".work-card");
@@ -2264,7 +2958,7 @@
         });
       });
 
-      // Creative Lightbox
+      // Creative & System Screenshot Lightbox
       var lb = document.getElementById("lightbox");
       var lbImg = document.getElementById("lbImg");
       var lbBrand = document.getElementById("lbBrand");
@@ -2276,10 +2970,11 @@
         if (lb) lb.classList.remove("open");
       }
 
-      wCards.forEach(function (card) {
+      document.querySelectorAll(".work-card, .sys-card").forEach(function (card) {
         card.addEventListener("click", function () {
           var img = card.querySelector("img");
           if (!lb || !img) return;
+          document.querySelectorAll("video").forEach(function (v) { try { v.pause(); } catch (e) {} });
           lbImg.src = img.src;
           lbImg.alt = img.alt;
           lbBrand.textContent = card.getAttribute("data-brand") || "";
